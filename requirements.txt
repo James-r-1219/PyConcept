@@ -1,0 +1,13 @@
+requests>=2.28.1
+pandas>=1.4.0
+numpy>=1.22.0
+networkx>=2.8
+scipy>=1.8.0
+scikit-learn>=1.0.0
+python-louvain>=0.16 # 社区检测库，通常是 community
+pathos>=0.3.0 # 用于并行处理
+tqdm>=4.64.0
+matplotlib>=3.5.0
+dateutil>=2.8.2 # pandas 依赖，但最好明确列出
+pyvis>=0.3.0
+statsmodels>=0.13.0
