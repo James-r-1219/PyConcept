@@ -20,7 +20,6 @@ try:
     from pyConcept.basic.community_analysis import DynamicCommunityAnalyzer
     from pyConcept.basic.burst_prediction import BurstConceptPredictor
     from pyConcept.basic.granger_causality import GrangerCausalityAnalyzer
-    from pyConcept.basic.visualization import ConceptVisualizer
 
     print("PyConcept模块导入成功!")
 except ImportError as e:
@@ -200,16 +199,9 @@ full_table = granger_analyzer.export_causal_relationships_table(
 
 # 指定关注的节点
 burst_concepts_list = [
-    ('https://openalex.org/C2777209026', 'Inflammasome'),
-    ('https://openalex.org/C145059251', 'microRNA'),
-    ('https://openalex.org/C2775941666', 'Overlap syndrome'),
-    ('https://openalex.org/C127561419', 'Downregulation and upregulation'),
-    ('https://openalex.org/C20518536', 'Microvesicles'),
-    ('https://openalex.org/C2779613421', 'Macrophage activation syndrome'),
-    ('https://openalex.org/C46111723', 'Proteomics'),
-    ('https://openalex.org/C20518536', 'Microvesicles'),
-    ('https://openalex.org/C2777385706', 'Autoimmune hemolytic anemia'),
-    ('https://openalex.org/C20518536', 'Microvesicles'),
+    ('https://openalex.org/C3007834351', 'Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)'),
+    ('https://openalex.org/C2779727006', 'FOXP3'),
+    ('https://openalex.org/C162317418', 'Transcriptome'),
 ]
 
 # 提取相关结果

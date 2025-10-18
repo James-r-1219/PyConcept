@@ -2,8 +2,10 @@
 
 ![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
-[![GitHub Workflow Status](https://img.shields.io/github/workflow/status/your-username/pyconcept/Python%20CI?label=tests)](https://github.com/your-username/pyconcept/actions)
-[![PyPI](https://img.shields.io/pypi/v/pyconcept.svg)](https://pypi.org/project/pyconcept/)
+
+[//]: # ([![GitHub Workflow Status]&#40;https://img.shields.io/github/workflow/status/your-username/pyconcept/Python%20CI?label=tests&#41;]&#40;https://github.com/your-username/pyconcept/actions&#41;)
+
+[//]: # ([![PyPI]&#40;https://img.shields.io/pypi/v/pyconcept.svg&#41;]&#40;https://pypi.org/project/pyconcept/&#41;)
 
 ## Introduction
 

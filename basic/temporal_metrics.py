@@ -1,6 +1,6 @@
 import networkx as nx
 from datetime import datetime
-from typing import Any
+from typing import Any, Optional
 from pathlib import Path
 import pickle
 import community as community_louvain
